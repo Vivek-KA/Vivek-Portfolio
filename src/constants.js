@@ -48,6 +48,7 @@ import movierecLogo from './assets/work_logo/netflix.png';
 import weatherLogo from './assets/work_logo/weather.png';
 import portfolio from './assets/work_logo/myportfolio.png';
 import imagesearchLogo from './assets/work_logo/imagesearch.png';
+import devconnectionLogo from './assets/work_logo/devconnection.png';
 
 
 
@@ -72,6 +73,8 @@ export const SkillsInfo = [
       { name: 'Node JS', logo: nodejsLogo },
       { name: 'MySQL', logo: mysqlLogo },
       { name: 'Firebase', logo: firebaseLogo },
+      { name: 'SpringBoot', logo: springbootLogo },
+      { name: 'Postgre', logo: postgreLogo },
     ],
   },
   {
@@ -89,6 +92,7 @@ export const SkillsInfo = [
       { name: 'GitHub', logo: githubLogo },
       { name: 'VS Code', logo: vscodeLogo },
       { name: 'Vercel', logo: vercelLogo },
+      { name: 'Postman', logo: postmanLogo },
     ],
   },
 ];
@@ -147,6 +151,17 @@ export const SkillsInfo = [
 
     {
       id: 0,
+      title: "DevConnection ",
+      description:
+        " DevConnect is a full-stack developer community platform built using React, Spring Boot, and PostgreSQL. It supports posts, comments, likes, and JWT authentication. I deployed the frontend on Vercel, backend on Render using Docker, and database on Neon. I also fixed a mass-assignment security vulnerability. ",
+       image: devconnectionLogo,
+        tags: [ "Java", "React.js", "Vite", "Spring Boot", "PostgreSQL", "Neon Database", "JWT Authentication", "REST API", "Docker", "Render", "Vercel", "Full Stack Development", "Git", "GitHub", "Application Security"],
+       github: "https://github.com/Vivek-KA/devconnect-backend",
+       webapp: "https://devconnect-frontend-one.vercel.app/",
+    },
+
+    {
+      id: 1,
       title: "CineWave - Movie Streaming Platform",
       description:
           "Created a Netflix-inspired streaming platform website with advanced functionalities using HTML,CSS, and JavaScript. Engineered core features like video streaming, user authentication, and content recommendation algorithms, ensuring responsive interface across devices and mirroring the professional quality seen in leading entertainment applications",
@@ -155,18 +170,7 @@ export const SkillsInfo = [
       github: "https://github.com/Vivek-KA/CineWave-Movie-Recommendation",
       webapp: "https://cine-wave-movie-recommendation.vercel.app/",
     },
-    
-     {
-      id: 1,
-      title: "My-Portfolio Website",
-      description:
-      "This is my personal portfolio website designed to showcase my skills, projects, and experience as a web developer. The portfolio features a modern, clean, and responsive user interface with smooth navigation and visually appealing layouts. It is built to provide a clear overview of my technical expertise, problem-solving abilities, and hands-on project experience. ",      
-      image: portfolio,
-      tags: ["HTML", "CSS", "JavaScript", "React JS", "Tailwind CSS"],
-      github: "https://github.com/Vivek-KA/My-Portfolio?tab=readme-ov-file",
-      webapp: "https://my-portfolio-red-iota-82.vercel.app/",
-    },
-    
+
     {
       id: 2,
       title: "Agriculture Equipment Rental system",
@@ -198,7 +202,7 @@ export const SkillsInfo = [
       github: "https://github.com/Vivek-KA/Weather-App",
       webapp: "https://image-search-engine-xh4s.vercel.app/i",
     },
-   
+
     {
       id: 5,
       title: "Gemini Clone",
@@ -208,6 +212,17 @@ export const SkillsInfo = [
         tags: ["React JS", "TMDB API", "HTML", "CSS", "JavaScript"],
        github: "https://github.com/Vivek-KA/Gemini-Clone",
       // webapp: "https://csprep.netlify.app/",
+    },
+
+     {
+      id: 6,
+      title: "My-Portfolio Website",
+      description:
+      "This is my personal portfolio website designed to showcase my skills, projects, and experience as a web developer. The portfolio features a modern, clean, and responsive user interface with smooth navigation and visually appealing layouts. It is built to provide a clear overview of my technical expertise, problem-solving abilities, and hands-on project experience. ",
+      image: portfolio,
+      tags: ["HTML", "CSS", "JavaScript", "React JS", "Tailwind CSS"],
+      github: "https://github.com/Vivek-KA/My-Portfolio?tab=readme-ov-file",
+      webapp: "https://my-portfolio-red-iota-82.vercel.app/",
     },
     
     
